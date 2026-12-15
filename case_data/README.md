@@ -1,6 +1,6 @@
 # Synthetic case data for joint CUA maintenance and task allocation
 
-This repository provides the numerical inputs and experiment protocols for **Joint Optimization of Selective Maintenance and Task Allocation for a Carrier Unmanned Aircraft Fleet under Multi-Wave Sorties**, by Mingyue Qian, Lei Wang and Xinwei Wang. This data snapshot was prepared on 2 November 2026 for the manuscript revision.
+This repository provides the numerical inputs and experiment protocols for **Coordinated Selective Maintenance and Task Allocation for Carrier-Based Unmanned Aircraft Fleets under Successive Sortie Waves**, by Mingyue Qian, Lei Wang and Xinwei Wang. This data snapshot was prepared on 2 November 2026 for the manuscript revision.
 
 The data are **manually specified synthetic planning instances**. They are not flight records, measurements or statistically calibrated estimates of a real carrier aircraft fleet. Results are model expectations. Scheduling a task does not imply an observed successful mission or probability-one success.
 

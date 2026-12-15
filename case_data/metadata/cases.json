@@ -1,5 +1,5 @@
 {
-  "manuscript": "Joint Optimization of Selective Maintenance and Task Allocation for a Carrier Unmanned Aircraft Fleet under Multi-Wave Sorties",
+  "manuscript": "Coordinated Selective Maintenance and Task Allocation for Carrier-Based Unmanned Aircraft Fleets under Successive Sortie Waves",
   "data_type": "manually specified synthetic planning instances",
   "not_empirically_calibrated": true,
   "subsystem_order": [
